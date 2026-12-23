@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders the portfolio home page', () => {
+test('renders the site home page', () => {
   render(<App />);
   expect(screen.getByText(/Hi There!/i)).toBeInTheDocument();
 });

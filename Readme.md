@@ -1,6 +1,6 @@
 <h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://nikhilxkumar.github.io" target="_blank">Nikhil Portfolio</a>
+  nikhilxkumar.github.io<br/>
+  <a href="https://nikhilxkumar.github.io" target="_blank">nikhilxkumar.github.io</a>
 </h2>
 
 
