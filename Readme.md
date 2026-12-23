@@ -33,3 +33,9 @@ The page will reload if you make edits.
 
 Open the project folder and Navigate to `/src/components/`. <br/>
 You will find all the components used and you can edit your information accordingly.
+
+## Deployment
+
+This repository deploys the React app with GitHub Actions. In the repository
+settings, open **Pages** and set **Build and deployment → Source** to **GitHub
+Actions**. Pushes to `main` then build and deploy the site automatically.
